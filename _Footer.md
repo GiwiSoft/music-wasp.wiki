@@ -1,0 +1,1 @@
+MusicWasp is GPL-3.0-only. [Source](https://github.com/GiwiSoft/music-wasp) · [Issues](https://github.com/GiwiSoft/music-wasp/issues) · [Releases](https://github.com/GiwiSoft/music-wasp/releases)

@@ -1,0 +1,16 @@
+**MusicWasp**
+
+- [Home](Home)
+- [Installation](Installation)
+- [Getting Started](Getting-Started)
+- [Library and Search](Library-and-Search)
+- [Playlists](Playlists)
+- [Tagging and Auto-tag](Tagging-and-Autotag)
+- [Playback and Audio](Playback-and-Audio)
+- [Appearance and Accessibility](Appearance-and-Accessibility)
+- [CLI](CLI)
+- [Configuration](Configuration)
+- [Architecture](Architecture)
+- [Development](Development)
+- [Troubleshooting](Troubleshooting)
+- [Roadmap](Roadmap)

@@ -1,0 +1,66 @@
+# Architecture
+
+## Crates
+
+```text
+core/   musicwasp-core   library DB, scanning, tags, playback/DSP, auto-tag, playlists, search
+gui/    musicwasp        egui/eframe application, settings, themes, dialogs
+cli/    musicwasp-cli    headless library and playlist tool
+```
+
+`gui` has a library target (`musicwasp_gui`) and a thin binary launcher. This lets kittest
+integration tests drive the real application.
+
+## Core modules
+
+- `library` - SQLite connection, queries, scans, imports, ratings and history
+- `player` - audio thread, queue handoff, gapless and crossfade
+- `dsp` - 10-band RBQ peaking EQ and preamp
+- `tags` - tag reading/writing and undo snapshots
+- `playlist` - manual playlists and nested folders
+- `m3u` - M3U parsing and export
+- `smart` - JSON rule definitions compiled to SQL
+- `search` - advanced query parser and saved searches
+- `autotag` - MusicBrainz/Cover Art Archive workflow
+- `scrobble` - ListenBrainz submissions
+
+## GUI modules
+
+- `app` - application state, transport, jobs, dialogs, library actions
+- `ui` - panels, track table, playlists, dialogs, settings windows
+- `theme` - palettes, JSON skins, glass backdrop, accessibility scaling
+- `i18n` - translation catalogues and language switching
+- `settings` - persisted settings, shortcuts, columns and layouts
+- `icons` - Phosphor icons, labels and logos
+- `mpris` - Linux desktop integration
+
+## Background work
+
+- scanning uses a worker thread with its own SQLite connection
+- progress and cancellation travel over a small channel
+- cover fetch and auto-tag work on worker threads
+- the watcher debounces filesystem events
+- the UI polls jobs and requests repaints instead of blocking
+
+## Database migrations
+
+Migrations are additive. Columns are checked with `PRAGMA table_info` before `ALTER TABLE`; indexes
+are created separately. `date_added` is backfilled from the older `added_at` field.
+
+## Native Wayland
+
+Native Wayland is the default. File drops use winit's Wayland data-device support. The repository
+temporarily pins a reviewed winit 0.30 backport and a local `egui-winit` clipboard patch so
+Hyprland and similar compositors receive both drops and clipboard on one data device. Set
+`MUSICWASP_X11=1` to force XWayland for one launch.
+
+## Tests
+
+- core integration tests live in `core/tests`
+- GUI integration tests live in `gui/tests`
+- private GUI unit tests live in `gui/tests/unit` and are included with `#[path]`
+- kittest drives the real app through AccessKit
+- a fake MusicBrainz server covers auto-tag without network
+- tests synthesize WAV files and need no sample library or audio device
+
+See [Development](Development) for commands.

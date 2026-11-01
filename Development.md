@@ -1,0 +1,68 @@
+# Development
+
+## Build
+
+```bash
+cargo build --workspace
+```
+
+Linux dependencies are listed in [Installation](Installation).
+
+## Tests
+
+```bash
+cargo test --workspace
+cargo test -p musicwasp-gui --test ui
+```
+
+Tests use temporary libraries and synthesized WAV files. No sample music or audio device is needed.
+
+## Live watch mode
+
+Install once:
+
+```bash
+cargo install cargo-watch --locked
+```
+
+Then:
+
+```bash
+scripts/dev-watch.sh                   # launch/restart GUI on every save
+WATCH_MODE=check scripts/dev-watch.sh  # fast compile check
+WATCH_MODE=test scripts/dev-watch.sh   # full tests
+```
+
+## Screenshot hooks
+
+Development builds support environment hooks that render screenshots and exit:
+
+```bash
+MUSICWASP_SCREENSHOT=/tmp/shot.png MUSICWASP_AUTOPLAY=1 cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/plain.png MUSICWASP_AUTOPLAY=1 MUSICWASP_PLAIN=1 cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/tags.png MUSICWASP_EDITOR=1 cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/rename.png MUSICWASP_RENAME=1 cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/eq.png MUSICWASP_EQ=1 cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/columns.png MUSICWASP_COLUMNS=1 cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/scan.png MUSICWASP_SCAN=/path/to/music cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/settings.png MUSICWASP_SETTINGS=1 cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/hygiene.png MUSICWASP_HYGIENE=1 cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/grid.png MUSICWASP_ALBUM_GRID=1 cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/undo.png MUSICWASP_UNDO=1 cargo run -p musicwasp-gui
+```
+
+Use a temporary data directory to avoid touching a real library:
+
+```bash
+MUSICWASP_DATA_DIR=/tmp/musicwasp-test MUSICWASP_SCREENSHOT=/tmp/shot.png cargo run -p musicwasp-gui
+```
+
+## Code layout
+
+See [Architecture](Architecture). The GUI is a library plus a thin binary, and tests live under
+`gui/tests`.
+
+## Release
+
+Tagged releases are built by GitHub Actions for Linux and Windows. Linux archives include binaries,
+desktop entry, icons, sample `skins.json` and translation files.

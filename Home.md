@@ -1,1 +1,44 @@
-Welcome to the music-wasp wiki!
+# MusicWasp
+
+A native music manager and player for **Linux and Windows**. One binary, no Electron, no web view.
+
+- Website: <https://giwisoft.github.io/music-wasp/>
+- Source: <https://github.com/GiwiSoft/music-wasp>
+- Releases: <https://github.com/GiwiSoft/music-wasp/releases>
+
+![MusicWasp](https://raw.githubusercontent.com/GiwiSoft/music-wasp/main/docs/screenshot.png)
+
+## What it does
+
+- incremental background scanning of 18 audio formats
+- genre, artist and album browser with advanced search and saved searches
+- star ratings, play/skip counts, listening history filters and history sorting
+- persistent track columns, compact rows and album-art rows
+- native playback with gapless joins, crossfade, ReplayGain, EQ and output selection
+- tag editing, batch tag actions, MusicBrainz auto-tagging and undo
+- album grid with artwork fetch, replacement and sidecar covers
+- manual playlists, nested playlist folders, smart playlists and M3U import/export
+- English, French, German and Spanish UI
+- nine skins plus custom JSON themes and high-contrast mode
+- Linux MPRIS2 controls and native Wayland drag-and-drop
+
+## Documentation
+
+- [Installation](Installation)
+- [Getting Started](Getting-Started)
+- [Library and Search](Library-and-Search)
+- [Playlists](Playlists)
+- [Tagging and Auto-tag](Tagging-and-Autotag)
+- [Playback and Audio](Playback-and-Audio)
+- [Appearance and Accessibility](Appearance-and-Accessibility)
+- [CLI](CLI)
+- [Configuration](Configuration)
+- [Architecture](Architecture)
+- [Development](Development)
+- [Troubleshooting](Troubleshooting)
+- [Roadmap](Roadmap)
+
+## Requirements
+
+Linux needs Rust, ALSA headers and pkg-config. Windows needs the MSVC Rust toolchain. SQLite is
+bundled. See [Installation](Installation).

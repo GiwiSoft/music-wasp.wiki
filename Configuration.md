@@ -1,0 +1,78 @@
+# Configuration
+
+## Data directory
+
+Default locations:
+
+- Linux: `~/.local/share/musicwasp/`
+- Windows: `%APPDATA%\musicwasp\`
+
+Portable / isolated mode:
+
+```bash
+MUSICWASP_DATA_DIR=/path/to/data musicwasp
+```
+
+The directory contains:
+
+- `library.db` - SQLite library
+- `library.db-wal`, `library.db-shm` - WAL files
+- `settings.json` - UI and playback settings
+- `tag-undo.json` - last tag-write snapshot
+- optional `skins.json` - custom skin definitions
+
+## settings.json
+
+Stored values include:
+
+- keyboard shortcuts
+- equalizer
+- skin and language
+- folded browser sections
+- track column order, visibility, widths and layout
+- queue panel visibility
+- folder watching and watched paths
+- ReplayGain and output device
+- crossfade length
+- ListenBrainz token and toggle
+- session state: view, search, selection, volume, queue, window geometry
+
+Settings are saved atomically on change.
+
+## skins.json
+
+Optional user skins live beside `settings.json`. Entries replace built-ins by id or add new ids.
+See [Appearance and Accessibility](Appearance-and-Accessibility) for the schema.
+
+## Translation catalogues
+
+The GUI reads embedded catalogues from `assets/i18n/`:
+
+- `en.json`
+- `fr.json`
+- `de.json`
+- `es.json`
+
+English is the complete fallback catalogue. Keys are stable; missing keys fall back to English.
+
+## Database schema
+
+```text
+tracks(id, path UNIQUE, title, artist, album, album_artist, genre, year,
+       track_no, disc_no, duration_secs, sample_rate, bitrate, channels,
+       format, size_bytes, mtime, added_at, rating, play_count, skip_count,
+       last_played, date_added)
+playlists(id, name, folder_id)
+playlist_folders(id, name, parent_id)
+playlist_tracks(playlist_id, track_id, position)
+smart_playlists(id, name, definition)
+saved_searches(id, name, query)
+```
+
+SQLite runs in WAL mode with a busy timeout. Schema changes are additive and migrate existing
+libraries in place.
+
+## Resetting
+
+Delete `settings.json` to reset only the UI. Delete the whole data directory to start a new library.
+Audio files are never deleted by MusicWasp.
