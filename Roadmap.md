@@ -12,11 +12,8 @@
 
 ## Possible follow-ups
 
-- file organizer based on tags, with preview and undo
 - Last.fm scrobbling in addition to ListenBrainz
-- smart playlist folders and smart-playlist M3U export
 - mini-player and tray controls
-- FTS5 full-text search for very large libraries
 
 ## Recently completed
 
@@ -25,6 +22,10 @@
 - ratings, play counts, skip counts and listening-history filters
 - saved searches and advanced search
 - nested playlist folders and empty playlists
+- smart playlists in folders and smart-playlist M3U export
+- FTS5 trigram search index
+- rename reconciliation with a dry-run preview
+- tag-based file organizer with preview, collision detection and undo
 - external JSON skins, including Liquid Glass and Winamp Classic
 - English, French, German and Spanish UI
 - accessibility pass and high-contrast skin

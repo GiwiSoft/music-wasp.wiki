@@ -87,7 +87,22 @@ Main menu → **Library hygiene** lists:
 Removing entries only deletes database rows. Audio files are never deleted, and playlist entries
 cascade with the removed rows.
 
+## Rename reconciliation
+
+Watcher events can leave a row pointing at a path that no longer exists after a file is renamed
+outside MusicWasp. **Possible renames → Find renames** scans the recorded music folders and matches
+those vanished rows against files that are present.
+
+Matches use tags, size, duration and mtime. Rows that were already re-imported by the watcher are
+merged back into the original row, keeping ratings, play counts and playlist entries.
+
+The result is a dry-run preview:
+
+- nothing is deleted or moved until **Apply renames** is confirmed
+- rows with a convincing match are excluded from **Prune all**
+- unmatched rows stay in **Missing files** for manual pruning
+
 ## Missing files and duplicates
 
 Use hygiene to find stale rows before reorganizing a music directory. Files can be re-imported by
-scanning their folder again.
+scanning their folder again. For bulk renames from tags, see [File Organizer](File-Organizer).

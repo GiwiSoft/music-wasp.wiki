@@ -24,12 +24,13 @@ Inside a playlist:
 Folders can be nested. Right-click a folder to:
 
 - create a playlist inside it
+- create a smart playlist inside it
 - create a subfolder
 - rename the folder
 - delete the folder
 
-Deleting a folder promotes its child playlists and folders one level; it does not delete them. Drag
-a playlist onto a folder to move it.
+Deleting a folder promotes its child playlists, smart playlists and folders one level; it does not
+delete them. Drag a playlist or a smart playlist onto a folder to move it.
 
 ## Smart playlists
 
@@ -43,7 +44,9 @@ A smart playlist stores a rule set:
 Rules are evaluated every time the playlist opens. Supported fields include title, artist, album,
 genre, year, duration, date added, rating and play count.
 
-Smart playlists can be edited from their context menu.
+Smart playlists live in the same folder tree as manual playlists. Drag one onto a folder to move it,
+or use **Move to folder** in its context menu. The context menu also offers **Edit rules**, **Rename**,
+**Export M3U** and **Delete**.
 
 ## M3U import and export
 
@@ -60,7 +63,8 @@ Export:
 - writes `#EXTM3U` and `#EXTINF` metadata
 - uses absolute track paths
 - available from a playlist's right-click menu
-- also available in the CLI
+- smart playlists export their evaluated tracks at export time
+- manual playlist export is also available in the CLI
 
 Dropping M3U files from the file manager imports them.
 

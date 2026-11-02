@@ -51,6 +51,20 @@ then restart. Colour values must be `#rrggbb` or `#rrggbbaa`.
 English is the fallback catalogue. Add the missing key to `assets/i18n/*.json` or use an English
 fallback until it is translated.
 
+## Files renamed outside MusicWasp
+
+Rows whose path vanished are listed in **Library hygiene → Missing files**. Run **Possible renames →
+Find renames** to preview matches against files that still exist; applying keeps ratings and play
+history. Nothing is deleted by the preview.
+
+## File organizer
+
+A `collision` row means the target already exists or two tracks render to the same path. Adjust the
+pattern or rename the conflicting file; the organizer never overwrites.
+
+If undo reports an occupied original path, move the file that took it and run undo again. Failed
+moves stay in `moves-undo.json`. Empty source folders are left behind by design.
+
 ## Get help
 
 Open an issue with:

@@ -44,8 +44,9 @@ Advanced field filters are described in [Library and Search](Library-and-Search)
 
 ## Main menu
 
-The ☰ menu contains Settings, Library hygiene, Undo last tag write, plain now-playing view, play
-queue visibility, track columns, album grid, equalizer, sorting and listening-history filters.
+The ☰ menu contains Settings, Library hygiene, Organize files from tags, Undo last tag write,
+Undo file moves, plain now-playing view, play queue visibility, track columns, album grid,
+equalizer, sorting and listening-history filters.
 
 ## Settings
 

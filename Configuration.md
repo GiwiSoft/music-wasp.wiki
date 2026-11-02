@@ -19,6 +19,7 @@ The directory contains:
 - `library.db-wal`, `library.db-shm` - WAL files
 - `settings.json` - UI and playback settings
 - `tag-undo.json` - last tag-write snapshot
+- `moves-undo.json` - last file-organizer batch, used by Undo
 - optional `skins.json` - custom skin definitions
 
 ## settings.json
@@ -35,6 +36,7 @@ Stored values include:
 - ReplayGain and output device
 - crossfade length
 - ListenBrainz token and toggle
+- organizer pattern and music folder
 - session state: view, search, selection, volume, queue, window geometry
 
 Settings are saved atomically on change.

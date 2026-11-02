@@ -17,7 +17,9 @@ A native music manager and player for **Linux and Windows**. One binary, no Elec
 - native playback with gapless joins, crossfade, ReplayGain, EQ and output selection
 - tag editing, batch tag actions, MusicBrainz auto-tagging and undo
 - album grid with artwork fetch, replacement and sidecar covers
-- manual playlists, nested playlist folders, smart playlists and M3U import/export
+- manual and smart playlists, nested playlist folders and M3U import/export
+- rename reconciliation for missing files, with a dry-run preview
+- tag-based file organizer with preview, collision detection and undo
 - English, French, German and Spanish UI
 - nine skins plus custom JSON themes and high-contrast mode
 - Linux MPRIS2 controls and native Wayland drag-and-drop
@@ -28,6 +30,7 @@ A native music manager and player for **Linux and Windows**. One binary, no Elec
 - [Getting Started](Getting-Started)
 - [Library and Search](Library-and-Search)
 - [Playlists](Playlists)
+- [File Organizer](File-Organizer)
 - [Tagging and Auto-tag](Tagging-and-Autotag)
 - [Playback and Audio](Playback-and-Audio)
 - [Appearance and Accessibility](Appearance-and-Accessibility)

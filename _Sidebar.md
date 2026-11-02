@@ -5,6 +5,7 @@
 - [Getting Started](Getting-Started)
 - [Library and Search](Library-and-Search)
 - [Playlists](Playlists)
+- [File Organizer](File-Organizer)
 - [Tagging and Auto-tag](Tagging-and-Autotag)
 - [Playback and Audio](Playback-and-Audio)
 - [Appearance and Accessibility](Appearance-and-Accessibility)

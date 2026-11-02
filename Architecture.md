@@ -17,17 +17,21 @@ integration tests drive the real application.
 - `player` - audio thread, queue handoff, gapless and crossfade
 - `dsp` - 10-band RBQ peaking EQ and preamp
 - `tags` - tag reading/writing and undo snapshots
-- `playlist` - manual playlists and nested folders
-- `m3u` - M3U parsing and export
+- `playlist` - manual playlists, smart-playlist folders and nested folders
+- `m3u` - M3U parsing and export for manual and smart playlists
 - `smart` - JSON rule definitions compiled to SQL
 - `search` - advanced query parser and saved searches
 - `autotag` - MusicBrainz/Cover Art Archive workflow
+- `reconcile` - dry-run matching of vanished rows to renamed files
+- `organize` - tag-based file moves, collision checks and the undo journal
 - `scrobble` - ListenBrainz submissions
 
 ## GUI modules
 
 - `app` - application state, transport, jobs, dialogs, library actions
 - `ui` - panels, track table, playlists, dialogs, settings windows
+- `hygiene` - missing files, duplicates and the rename preview window
+- `organize` - file organizer preview table and apply/undo window
 - `theme` - palettes, JSON skins, glass backdrop, accessibility scaling
 - `i18n` - translation catalogues and language switching
 - `settings` - persisted settings, shortcuts, columns and layouts
