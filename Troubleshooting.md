@@ -32,9 +32,10 @@ that are genuinely different recordings but share tags may be intentionally grou
 
 ## Scan appears stuck
 
-Scans run in the background. Counts are live; unchanged files are skipped quickly, while first-time
-tag reading can take longer. Stop after the current file with the X beside the spinner in
-Settings → General.
+Scans run in the background. The progress bar shows found/total files, indexed and unchanged counts.
+The total is counted before tag reading starts, so the bar may pause while that first pass walks the
+folder. Unchanged files are skipped quickly; first-time tag reading takes longer. Stop after the
+current file with the X beside the spinner in Settings → General or the toolbar.
 
 ## Reset settings
 

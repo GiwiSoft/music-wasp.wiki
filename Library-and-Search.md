@@ -10,7 +10,9 @@ Scans are incremental:
 - existing paths are loaded once into a path to `mtime + size` map
 - unchanged files are skipped without re-reading tags
 - changed and new files are read and committed in batches
-- progress and cancellation are available from Settings
+- audio files are counted up front so progress has a total
+- Settings and the toolbar show a progress bar with found/total, indexed and unchanged counts
+- cancellation is available from Settings and the toolbar
 
 The scan worker uses its own SQLite connection, so the UI remains usable while indexing.
 

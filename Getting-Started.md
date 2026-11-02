@@ -7,8 +7,9 @@
 3. Choose a folder under **LIBRARY** or type its path.
 4. Press **Scan**.
 
-Indexing runs in a background thread. The spinner and counts show progress. Press the X next to the
-spinner to stop after the current file. Repeat scans skip files whose size and mtime are unchanged.
+Indexing runs in a background thread. The spinner and progress bar show found/total files, indexed
+and unchanged counts. Press the X next to the spinner to stop after the current file. Repeat scans
+skip files whose size and mtime are unchanged.
 
 A successful scan also registers the folder for watching. New files are imported automatically and
 tag edits made in another editor refresh existing rows. Renames and deletions are reported by
