@@ -37,6 +37,15 @@ The total is counted before tag reading starts, so the bar may pause while that 
 folder. Unchanged files are skipped quickly; first-time tag reading takes longer. Stop after the
 current file with the X beside the spinner in Settings → General or the toolbar.
 
+## Restore a library
+
+If the library database is damaged or a bulk operation went wrong, open **Settings → General →
+Restore…** and pick a backup. A safety backup of the current database is written next to the others
+before the swap. Stop indexing first; restore refuses while a scan is running.
+
+If the app cannot start, the backups are plain SQLite files in the data directory's `backups/`
+folder and can be copied over `library.db` while MusicWasp is closed.
+
 ## Reset settings
 
 Delete `settings.json` from the data directory. To start with a completely fresh library, remove the

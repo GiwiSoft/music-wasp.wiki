@@ -17,6 +17,19 @@ cargo test -p musicwasp-gui --test ui
 
 Tests use temporary libraries and synthesized WAV files. No sample music or audio device is needed.
 
+## Snapshot tests
+
+Image baselines for the main skins and accessibility modes live in `gui/tests/snapshots/`:
+
+```bash
+cargo test -p musicwasp-gui --test snapshots
+UPDATE_SNAPSHOTS=force cargo test -p musicwasp-gui --test snapshots
+```
+
+The second command regenerates the baselines after an intentional UI change. The test uses the wgpu
+renderer, so a GPU or software Vulkan driver is required; the Linux CI job installs
+`mesa-vulkan-drivers`. Snapshot tests are gated to Linux.
+
 ## Live watch mode
 
 Install once:
@@ -51,6 +64,7 @@ MUSICWASP_SCREENSHOT=/tmp/renames.png MUSICWASP_RECONCILE=1 cargo run -p musicwa
 MUSICWASP_SCREENSHOT=/tmp/organize.png MUSICWASP_ORGANIZE=1 cargo run -p musicwasp-gui
 MUSICWASP_SCREENSHOT=/tmp/skin-editor.png MUSICWASP_SKIN_EDITOR=1 cargo run -p musicwasp-gui
 MUSICWASP_SCREENSHOT=/tmp/mini.png MUSICWASP_MINI=1 MUSICWASP_AUTOPLAY=1 cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/restore.png MUSICWASP_RESTORE_DIALOG=1 cargo run -p musicwasp-gui
 MUSICWASP_SCREENSHOT=/tmp/grid.png MUSICWASP_ALBUM_GRID=1 cargo run -p musicwasp-gui
 MUSICWASP_SCREENSHOT=/tmp/undo.png MUSICWASP_UNDO=1 cargo run -p musicwasp-gui
 ```

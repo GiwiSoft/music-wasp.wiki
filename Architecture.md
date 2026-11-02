@@ -13,7 +13,8 @@ integration tests drive the real application.
 
 ## Core modules
 
-- `library` - SQLite connection, queries, scans, imports, ratings and history
+- `library` - SQLite connection, queries, scans, imports, ratings, history and restore
+- `backup` - timestamped `VACUUM INTO` backups and validation
 - `player` - audio thread, queue handoff, gapless and crossfade
 - `dsp` - 10-band RBQ peaking EQ and preamp
 - `tags` - tag reading/writing and undo snapshots

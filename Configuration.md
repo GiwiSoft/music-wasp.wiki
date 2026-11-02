@@ -20,7 +20,20 @@ The directory contains:
 - `settings.json` - UI and playback settings
 - `tag-undo.json` - last tag-write snapshot
 - `moves-undo.json` - last file-organizer batch, used by Undo
+- `backups/` - timestamped library backups
 - optional `skins.json` - custom skin definitions and colour overrides written by the skin editor
+
+## Backups
+
+**Settings → General** has **Back up library** and **Restore…**.
+
+- Backups are consistent SQLite files written with `VACUUM INTO` into `backups/` and named by UTC
+  date and time.
+- Restoring validates the file, refuses while indexing is running, and writes a safety backup of the
+  current database first.
+- Only the library database is replaced. `settings.json`, `tag-undo.json`, `moves-undo.json` and
+  `skins.json` are kept.
+- After a restore, playback stops, the queue and selection are cleared and the library view reloads.
 
 ## settings.json
 
