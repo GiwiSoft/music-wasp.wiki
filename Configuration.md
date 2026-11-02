@@ -20,7 +20,7 @@ The directory contains:
 - `settings.json` - UI and playback settings
 - `tag-undo.json` - last tag-write snapshot
 - `moves-undo.json` - last file-organizer batch, used by Undo
-- optional `skins.json` - custom skin definitions
+- optional `skins.json` - custom skin definitions and colour overrides written by the skin editor
 
 ## settings.json
 

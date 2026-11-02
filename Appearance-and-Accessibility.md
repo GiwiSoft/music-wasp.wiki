@@ -29,10 +29,26 @@ Select a skin in Settings. The choice, toolbar logo and window icon are remember
 High contrast uses a black background, white text and a bright yellow accent. Liquid Glass uses a
 gradient backdrop with translucent panels, rounded surfaces and layered shadows.
 
+## Editing skins
+
+The SKIN section in **Settings → General** has four actions:
+
+- **Open skins folder** - reveals the data directory that holds `skins.json`
+- **Reload skins** - re-reads `skins.json` after an external edit and re-applies the selection
+- **Duplicate selected skin** - writes a `<id>-copy` entry with the current colours and switches to it
+- **Edit colours…** - opens the palette editor
+
+The palette editor previews every colour change immediately. **Save to skins.json** stores the
+palette as an entry with the same id, so editing a built-in skin creates a user override; **Reset**
+restores the stored palette and **Cancel** leaves without saving.
+
+Duplicated skins and saved palettes are normal `skins.json` entries and can be edited by hand or
+removed by deleting the file or the entry and pressing **Reload skins**.
+
 ## Custom skins
 
 Built-in definitions live in `assets/skins.json`. To add or override skins, place a `skins.json`
-beside `settings.json` in the data directory.
+beside `settings.json` in the data directory. The skin editor writes to that file.
 
 ```json
 {

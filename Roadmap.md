@@ -6,7 +6,6 @@
 - device sync (MTP / Android)
 - podcast and internet radio support
 - lyrics display and synchronized `.lrc`
-- a skin editor for custom JSON themes
 - backup and restore for the library database
 - richer duplicate detection and optional automatic reconciliation
 
@@ -27,6 +26,7 @@
 - rename reconciliation with a dry-run preview
 - tag-based file organizer with preview, collision detection and undo
 - external JSON skins, including Liquid Glass and Winamp Classic
+- live skin colour editor with duplicate, reload and open-folder actions
 - English, French, German and Spanish UI
 - accessibility pass and high-contrast skin
 - headless kittest regression tests and fake MusicBrainz server

@@ -44,7 +44,8 @@ data directory. Audio files are never deleted by MusicWasp.
 ## Invalid skins.json
 
 A malformed `skins.json` is ignored and the built-in skins remain available. Check the JSON syntax,
-then restart. Colour values must be `#rrggbb` or `#rrggbbaa`.
+then press **Reload skins** in Settings (or restart). Colour values must be `#rrggbb` or
+`#rrggbbaa`.
 
 ## Translation missing
 

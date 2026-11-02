@@ -49,6 +49,7 @@ MUSICWASP_SCREENSHOT=/tmp/settings.png MUSICWASP_SETTINGS=1 cargo run -p musicwa
 MUSICWASP_SCREENSHOT=/tmp/hygiene.png MUSICWASP_HYGIENE=1 cargo run -p musicwasp-gui
 MUSICWASP_SCREENSHOT=/tmp/renames.png MUSICWASP_RECONCILE=1 cargo run -p musicwasp-gui
 MUSICWASP_SCREENSHOT=/tmp/organize.png MUSICWASP_ORGANIZE=1 cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/skin-editor.png MUSICWASP_SKIN_EDITOR=1 cargo run -p musicwasp-gui
 MUSICWASP_SCREENSHOT=/tmp/grid.png MUSICWASP_ALBUM_GRID=1 cargo run -p musicwasp-gui
 MUSICWASP_SCREENSHOT=/tmp/undo.png MUSICWASP_UNDO=1 cargo run -p musicwasp-gui
 ```

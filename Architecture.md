@@ -32,7 +32,7 @@ integration tests drive the real application.
 - `ui` - panels, track table, playlists, dialogs, settings windows
 - `hygiene` - missing files, duplicates and the rename preview window
 - `organize` - file organizer preview table and apply/undo window
-- `theme` - palettes, JSON skins, glass backdrop, accessibility scaling
+- `theme` - palettes, JSON skins, live colour editor, glass backdrop, accessibility scaling
 - `i18n` - translation catalogues and language switching
 - `settings` - persisted settings, shortcuts, columns and layouts
 - `icons` - Phosphor icons, labels and logos
