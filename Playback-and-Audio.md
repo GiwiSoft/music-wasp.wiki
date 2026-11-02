@@ -61,6 +61,11 @@ Enable scrobbling in Settings → General and paste a user token. MusicWasp subm
 
 No developer API key is needed.
 
+## Mini player
+
+Main menu → **Mini player** opens a compact always-on-top window with the current track, seek bar
+and transport buttons. See [Mini Player and Tray](Mini-Player-and-Tray).
+
 ## MPRIS2 on Linux
 
 MusicWasp registers `org.mpris.MediaPlayer2.musicwasp`. Desktop media keys, GNOME/KDE controls,

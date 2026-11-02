@@ -66,6 +66,17 @@ pattern or rename the conflicting file; the organizer never overwrites.
 If undo reports an occupied original path, move the file that took it and run undo again. Failed
 moves stay in `moves-undo.json`. Empty source folders are left behind by design.
 
+## Mini player
+
+The mini player is a separate always-on-top window. Close it with its X button or toggle **Mini
+player** in the main menu. The main library window keeps playing in the background.
+
+## Tray icon missing
+
+The Linux tray needs a StatusNotifierItem host. KDE Plasma, XFCE and Cinnamon provide one; on GNOME
+install an AppIndicator extension. If the host is missing, MusicWasp disables the setting and reports
+that the tray is unavailable. MPRIS controls keep working without a tray.
+
 ## Get help
 
 Open an issue with:

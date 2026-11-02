@@ -32,6 +32,8 @@ integration tests drive the real application.
 - `ui` - panels, track table, playlists, dialogs, settings windows
 - `hygiene` - missing files, duplicates and the rename preview window
 - `organize` - file organizer preview table and apply/undo window
+- `mini_player` - compact viewport and its command bridge
+- `tray` - Linux StatusNotifierItem menu and transport commands
 - `theme` - palettes, JSON skins, live colour editor, glass backdrop, accessibility scaling
 - `i18n` - translation catalogues and language switching
 - `settings` - persisted settings, shortcuts, columns and layouts

@@ -32,6 +32,7 @@ Stored values include:
 - folded browser sections
 - track column order, visibility, widths and layout
 - queue panel visibility
+- mini-player and tray visibility
 - folder watching and watched paths
 - ReplayGain and output device
 - crossfade length

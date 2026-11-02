@@ -12,7 +12,6 @@
 ## Possible follow-ups
 
 - Last.fm scrobbling in addition to ListenBrainz
-- mini-player and tray controls
 
 ## Recently completed
 
@@ -25,6 +24,7 @@
 - FTS5 trigram search index
 - rename reconciliation with a dry-run preview
 - tag-based file organizer with preview, collision detection and undo
+- always-on-top mini player and optional Linux tray controls
 - external JSON skins, including Liquid Glass and Winamp Classic
 - live skin colour editor with duplicate, reload and open-folder actions
 - English, French, German and Spanish UI

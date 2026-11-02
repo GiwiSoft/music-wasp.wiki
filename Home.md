@@ -22,6 +22,7 @@ A native music manager and player for **Linux and Windows**. One binary, no Elec
 - tag-based file organizer with preview, collision detection and undo
 - English, French, German and Spanish UI
 - nine skins plus custom JSON themes, a live colour editor and high-contrast mode
+- compact always-on-top mini player and optional Linux tray controls
 - Linux MPRIS2 controls and native Wayland drag-and-drop
 
 ## Documentation
@@ -33,6 +34,7 @@ A native music manager and player for **Linux and Windows**. One binary, no Elec
 - [File Organizer](File-Organizer)
 - [Tagging and Auto-tag](Tagging-and-Autotag)
 - [Playback and Audio](Playback-and-Audio)
+- [Mini Player and Tray](Mini-Player-and-Tray)
 - [Appearance and Accessibility](Appearance-and-Accessibility)
 - [CLI](CLI)
 - [Configuration](Configuration)
