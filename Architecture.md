@@ -58,7 +58,8 @@ are created separately. `date_added` is backfilled from the older `added_at` fie
 
 Native Wayland is the default. File drops use winit's Wayland data-device support. The repository
 temporarily pins a reviewed winit 0.30 backport and a local `egui-winit` clipboard patch so
-Hyprland and similar compositors receive both drops and clipboard on one data device. Set
+Hyprland and similar compositors receive both drops and clipboard on one data device. The removal
+checklist lives in `patches/REMOVAL.md`, and a dependency-update test guards the pins. Set
 `MUSICWASP_X11=1` to force XWayland for one launch.
 
 ## Tests

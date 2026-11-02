@@ -75,6 +75,17 @@ Use a temporary data directory to avoid touching a real library:
 MUSICWASP_DATA_DIR=/tmp/musicwasp-test MUSICWASP_SCREENSHOT=/tmp/shot.png cargo run -p musicwasp-gui
 ```
 
+## Temporary Wayland patches
+
+The workspace pins a reviewed winit backport and a local `egui-winit` clipboard patch for native
+Wayland file drops and clipboard on compositors that only serve a client's first data device.
+
+- Removal checklist and verification steps: `patches/REMOVAL.md`
+- Guard test: `cargo test -p musicwasp-gui --test temporary_patches`
+
+The test fails when the pinned revision, the eframe requirement or the patched crate version drifts,
+so dependency bumps must either update the patches deliberately or remove them.
+
 ## Code layout
 
 See [Architecture](Architecture). The GUI is a library plus a thin binary, and tests live under

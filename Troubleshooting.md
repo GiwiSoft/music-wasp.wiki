@@ -13,7 +13,8 @@ On Linux, install ALSA development headers before building.
 Native Wayland is the default. File drops use winit's data-device support. Text clipboard uses the
 same data device so compositors such as Hyprland deliver both.
 
-If a compositor misbehaves, force XWayland for one launch:
+The repository temporarily carries upstream backports for this; see `patches/REMOVAL.md` before
+updating winit or egui. If a compositor misbehaves, force XWayland for one launch:
 
 ```bash
 MUSICWASP_X11=1 musicwasp
