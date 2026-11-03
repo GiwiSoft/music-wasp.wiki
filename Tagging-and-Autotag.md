@@ -1,8 +1,8 @@
 # Tagging and Auto-tag
 
-## Tag editor
+## Properties editor
 
-Select one track and press **Edit tags** (`Ctrl+F2`). Editable fields:
+Select one track and press **Edit properties** (`Ctrl+F2`). Editable fields:
 
 - title
 - artist
@@ -12,16 +12,22 @@ Select one track and press **Edit tags** (`Ctrl+F2`). Editable fields:
 - year
 - track number
 - disc number
+- volume (ReplayGain)
+
+The volume field is a per-track gain in dB, written as `REPLAYGAIN_TRACK_GAIN`. Tick the checkbox and
+drag the value to set it; unticking clears the tag. Playback applies it when **Apply ReplayGain tags**
+is enabled in Settings.
 
 Changes are written through `lofty` and the library row is refreshed from the file.
 
 ## Batch editing
 
-Select several tracks and open the tag editor:
+Select several tracks and open the properties editor:
 
 - shared values are pre-filled
 - empty fields are left unchanged
 - only written fields touch every file
+- the ReplayGain checkbox is left off by default, so existing per-track gain stays unchanged
 - every write keeps a pre-write snapshot for Undo
 
 ## Batch actions

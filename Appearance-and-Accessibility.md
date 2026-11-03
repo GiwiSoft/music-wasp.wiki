@@ -115,7 +115,7 @@ Drag column dividers in the table to resize. The configuration persists in `sett
 | Stop | `Ctrl+.` |
 | Volume up / down | `Ctrl+Up` / `Ctrl+Down` |
 | Rename focused field / playlist | `F2` |
-| Edit tags | `Ctrl+F2` |
+| Edit properties | `Ctrl+F2` |
 | Focus search box | `Ctrl+F` |
 | Open settings | `Ctrl+,` |
 | Open equalizer | `Ctrl+E` |
