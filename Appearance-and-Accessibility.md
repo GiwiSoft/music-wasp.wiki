@@ -65,6 +65,8 @@ beside `settings.json` in the data directory. The skin editor writes to that fil
       "aliases": ["berry-pink"],
       "icon": "berry.png",
       "background": "backgrounds/berry.png",
+      "background_gradient": ["#fbeef4", "#e8e4ff"],
+      "background_angle": 135,
       "light": true,
       "glass": false,
       "palette": {
@@ -87,7 +89,13 @@ beside `settings.json` in the data directory. The skin editor writes to that fil
 
 Colours accept `#rrggbb` or `#rrggbbaa`. `icon` accepts `light`, `dark` or a path relative to
 `skins.json`. `background` is an optional image path relative to `skins.json`; it is scaled to cover
-the window and panels become slightly translucent so the image remains visible. Missing palette fields fall back to MusicWasp Dark. `glass: true` enables the
+the window and panels become slightly translucent so the image remains visible.
+
+`background_gradient` accepts two or more colours and paints a linear background gradient.
+`background_angle` is the direction in degrees (`0` = left to right, `90` = top to bottom, default
+`135`). If both a gradient and an image are set, the image is drawn over the gradient. A gradient
+replaces the glass backdrop and also makes panels slightly translucent. The built-in Cosmic skins use
+this. Missing palette fields fall back to MusicWasp Dark. `glass: true` enables the
 translucent backdrop; optional `backdrop` supplies four corner colours. `square` and `compact`
 support classic skins such as Winamp Classic.
 
