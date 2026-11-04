@@ -18,6 +18,12 @@ is the complete fallback catalogue. Missing keys fall back to English.
 - Midnight
 - Forest
 - Mono
+- Material Dark
+- Material Light
+- Cosmic Dark
+- Cosmic Light
+- Cupertino Dark
+- Cupertino Light
 - Winamp Classic
 - High contrast
 - Liquid Glass Dark
@@ -31,7 +37,7 @@ gradient backdrop with translucent panels, rounded surfaces and layered shadows.
 
 ## Editing skins
 
-The SKIN section in **Settings → General** has four actions:
+The SKIN section in **Settings → Look and feel** has four actions:
 
 - **Open skins folder** - reveals the data directory that holds `skins.json`
 - **Reload skins** - re-reads `skins.json` after an external edit and re-applies the selection
@@ -58,6 +64,7 @@ beside `settings.json` in the data directory. The skin editor writes to that fil
       "label": "Berry",
       "aliases": ["berry-pink"],
       "icon": "berry.png",
+      "background": "backgrounds/berry.png",
       "light": true,
       "glass": false,
       "palette": {
@@ -79,7 +86,8 @@ beside `settings.json` in the data directory. The skin editor writes to that fil
 ```
 
 Colours accept `#rrggbb` or `#rrggbbaa`. `icon` accepts `light`, `dark` or a path relative to
-`skins.json`. Missing palette fields fall back to MusicWasp Dark. `glass: true` enables the
+`skins.json`. `background` is an optional image path relative to `skins.json`; it is scaled to cover
+the window and panels become slightly translucent so the image remains visible. Missing palette fields fall back to MusicWasp Dark. `glass: true` enables the
 translucent backdrop; optional `backdrop` supplies four corner colours. `square` and `compact`
 support classic skins such as Winamp Classic.
 

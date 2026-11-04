@@ -4,7 +4,7 @@
 
 The mini player is a compact always-on-top window for keeping playback visible outside the library.
 
-Open it from the main menu (`☰`) → **Mini player**, or enable **Settings → General → WINDOW → Mini
+Open it from the main menu (`☰`) → **Mini player**, or enable **Settings → Look and feel → WINDOW → Mini
 player (always on top)**. Closing the window turns the setting off again.
 
 It shows:
@@ -19,7 +19,7 @@ skin.
 
 ## Linux tray icon
 
-The tray icon is optional and Linux-only. Enable it with **Settings → General → WINDOW → Tray icon**
+The tray icon is optional and Linux-only. Enable it with **Settings → Look and feel → WINDOW → Tray icon**
 or the matching main-menu entry.
 
 The icon needs a StatusNotifierItem host, which most Linux desktops provide through KDE Plasma,

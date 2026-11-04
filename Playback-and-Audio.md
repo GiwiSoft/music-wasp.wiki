@@ -27,7 +27,7 @@ Track context menu also offers **Play next** and **Add to queue**.
 
 ## Output devices
 
-Settings → General lists available output devices. Switching devices keeps the current track and
+Settings → Track options lists available output devices. Switching devices keeps the current track and
 position where possible.
 
 ## ReplayGain
@@ -54,7 +54,7 @@ Ratings and history can be used in sorting, filters and smart playlists.
 
 ## ListenBrainz
 
-Enable scrobbling in Settings → General and paste a user token. MusicWasp submits:
+Enable scrobbling in Settings → Track options and paste a user token. MusicWasp submits:
 
 - playing now when a track starts
 - a single listen after 50% or four minutes

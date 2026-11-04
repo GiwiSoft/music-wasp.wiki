@@ -36,11 +36,11 @@ that are genuinely different recordings but share tags may be intentionally grou
 Scans run in the background. The progress bar shows found/total files, indexed and unchanged counts.
 The total is counted before tag reading starts, so the bar may pause while that first pass walks the
 folder. Unchanged files are skipped quickly; first-time tag reading takes longer. Stop after the
-current file with the X beside the spinner in Settings → General or the toolbar.
+current file with the X beside the spinner in Settings → Track options or the toolbar.
 
 ## Restore a library
 
-If the library database is damaged or a bulk operation went wrong, open **Settings → General →
+If the library database is damaged or a bulk operation went wrong, open **Settings → Track options →
 Restore…** and pick a backup. A safety backup of the current database is written next to the others
 before the swap. Stop indexing first; restore refuses while a scan is running.
 

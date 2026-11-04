@@ -21,11 +21,11 @@ The directory contains:
 - `tag-undo.json` - last tag-write snapshot
 - `moves-undo.json` - last file-organizer batch, used by Undo
 - `backups/` - timestamped library backups
-- optional `skins.json` - custom skin definitions and colour overrides written by the skin editor
+- optional `skins.json` - custom skin definitions, colour overrides and background images
 
 ## Backups
 
-**Settings → General** has **Back up library** and **Restore…**.
+**Settings → Track options** has **Back up library** and **Restore…**.
 
 - Backups are consistent SQLite files written with `VACUUM INTO` into `backups/` and named by UTC
   date and time.

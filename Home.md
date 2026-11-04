@@ -21,7 +21,7 @@ A native music manager and player for **Linux and Windows**. One binary, no Elec
 - rename reconciliation for missing files, with a dry-run preview
 - tag-based file organizer with preview, collision detection and undo
 - English, French, German and Spanish UI
-- nine skins plus custom JSON themes, a live colour editor and high-contrast mode
+- fifteen skins, custom JSON themes, background images, a live colour editor and high-contrast mode
 - compact always-on-top mini player and optional Linux tray controls
 - Linux MPRIS2 controls and native Wayland drag-and-drop
 

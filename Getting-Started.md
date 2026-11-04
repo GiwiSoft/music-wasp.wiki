@@ -53,8 +53,10 @@ equalizer, sorting and listening-history filters.
 
 Open **Settings** with `Ctrl+,`:
 
-- **General**: library folder, scan, language, skins, accessibility, folder watching, ReplayGain,
-  output device, crossfade and ListenBrainz.
+- **General**: language and accessibility.
+- **Look and feel**: skin selection, skin editor, background images, mini player and tray.
+- **Track options**: library folder, scan, backups, folder watching, ReplayGain, output device,
+  crossfade and ListenBrainz.
 - **Keybindings**: click a binding and press the new key combination. `Delete` clears it.
 - **About**: project link and license information.
 
