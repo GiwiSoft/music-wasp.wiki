@@ -91,6 +91,19 @@ so dependency bumps must either update the patches deliberately or remove them.
 See [Architecture](Architecture). The GUI is a library plus a thin binary, and tests live under
 `gui/tests`.
 
+## UI assets
+
+- `assets/fonts/` bundles Inter Regular/SemiBold and the SIL OFL licence; the fonts are embedded by
+  `icons::install`, together with the Phosphor icon face
+- `theme::apply_palette` owns radii, spacing, typography, shadows, scrollbars and control sizing for
+  every skin; `theme::semibold` renders the SemiBold family
+- keep new controls on the shared spacing scale so `square`, `compact` and 120% text mode still fit
+- intentional changes to fonts, spacing or radii need fresh snapshot baselines:
+
+```bash
+UPDATE_SNAPSHOTS=force cargo test -p musicwasp-gui --test snapshots
+```
+
 ## Release
 
 Tagged releases are built by GitHub Actions for Linux and Windows. Linux archives include binaries,

@@ -35,10 +35,11 @@ integration tests drive the real application.
 - `organize` - file organizer preview table and apply/undo window
 - `mini_player` - compact viewport and its command bridge
 - `tray` - Linux StatusNotifierItem menu and transport commands
-- `theme` - palettes, JSON skins, live colour editor, glass backdrop, accessibility scaling
+- `theme` - palettes, JSON skins, live colour editor, surface/typography tokens, glass backdrop,
+  accessibility scaling
 - `i18n` - translation catalogues and language switching
 - `settings` - persisted settings, shortcuts, columns and layouts
-- `icons` - Phosphor icons, labels and logos
+- `icons` - Inter and Phosphor font registration, labels and logos
 - `mpris` - Linux desktop integration
 
 ## Background work

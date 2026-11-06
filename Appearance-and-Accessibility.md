@@ -35,6 +35,23 @@ Select a skin in Settings. The choice, toolbar logo and window icon are remember
 High contrast uses a black background, white text and a bright yellow accent. Liquid Glass uses a
 gradient backdrop with translucent panels, rounded surfaces and layered shadows.
 
+## Visual design
+
+The UI ships with the [Inter](https://rsms.me/inter/) typeface (Regular and SemiBold, embedded in the
+binary under the SIL Open Font License). Skins change colours and surface treatment; the shared
+layout and type scale keep every skin usable.
+
+- rounded panels and controls, with soft shadows on roomier skins
+- accent bar and accent text on the selected browser row and track row
+- hover transitions, overlay scrollbars on roomier skins and a pointing-hand cursor on interactive
+  controls
+- semibold track titles, album titles and section headers
+- `square` skins (for example Winamp Classic) keep sharp corners and flat surfaces
+- `compact` skins tighten spacing and control heights, including the larger-text mode
+
+Panels, buttons and table rows all follow the active palette. Light and dark skins rebuild the full
+egui `Visuals`, so dialogs, menus, sliders and text fields match the selected skin automatically.
+
 ## Editing skins
 
 The SKIN section in **Settings → Look and feel** has four actions:
@@ -98,6 +115,11 @@ replaces the glass backdrop and also makes panels slightly translucent. The buil
 this. Missing palette fields fall back to MusicWasp Dark. `glass: true` enables the
 translucent backdrop; optional `backdrop` supplies four corner colours. `square` and `compact`
 support classic skins such as Winamp Classic.
+
+`bg_selected` drives selected rows, selected tabs and the text-selection colour. On opaque skins it is
+blended slightly toward `bg_dark` so the fill stays soft; translucent and high-contrast skins use the
+colour unchanged. Selection bars, hover washes and dividers are derived from the palette, so a custom
+skin rarely needs more than the eleven palette entries.
 
 ## Track columns and layouts
 
