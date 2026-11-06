@@ -128,7 +128,8 @@ the app's `wgpu` device. The GUI renders with `wgpu` (Vulkan on Linux, DX12 on W
 fallback), and post-EQ PCM from the playback thread feeds the preset analysis.
 
 - **Settings → Visualizer** or the main menu toggles the feature
-- six bundled presets from lactea; extra `.milk` / `.milk2` files go into
+- 26 bundled presets: lactea originals and the classic Ryan Geiss pack; extra
+  `.milk` / `.milk2` files go into
   `<data directory>/presets`
 - **Selected preset** keeps one preset; **Shuffle all presets** switches every 10-180 seconds
 - 30 or 60 fps target
