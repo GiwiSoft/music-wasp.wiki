@@ -121,6 +121,24 @@ blended slightly toward `bg_dark` so the fill stays soft; translucent and high-c
 colour unchanged. Selection bars, hover washes and dividers are derived from the palette, so a custom
 skin rarely needs more than the eleven palette entries.
 
+## MilkDrop visualizer
+
+The visualizer uses the pure-Rust [lactea](https://github.com/M0Rf30/lactea) MilkDrop 2/3 engine on
+the app's `wgpu` device. The GUI renders with `wgpu` (Vulkan on Linux, DX12 on Windows, OpenGL ES
+fallback), and post-EQ PCM from the playback thread feeds the preset analysis.
+
+- **Settings → Visualizer** or the main menu toggles the feature
+- six bundled presets from lactea; extra `.milk` / `.milk2` files go into
+  `<data directory>/presets`
+- **Selected preset** keeps one preset; **Shuffle all presets** switches every 10-180 seconds
+- 30 or 60 fps target
+- shown as a panel above the transport bar and as the background of the Now Playing screen
+- **F11** toggles fullscreen; **Esc** leaves it
+- the visualizer pauses rendering when disabled and does not touch the audio output
+
+Preset rendering is deterministic for a given preset, audio stream and seed. Rendering is capped at
+1280×720 internally and scaled to the panel, so 4K and HiDPI screens stay responsive.
+
 ## Track columns and layouts
 
 Main menu → **Track columns**:

@@ -17,6 +17,7 @@ integration tests drive the real application.
 - `backup` - timestamped `VACUUM INTO` backups and validation
 - `player` - audio thread, queue handoff, gapless and crossfade
 - `dsp` - 10-band RBQ peaking EQ and preamp
+- `analysis` - lock-free post-EQ PCM tap for the visualizer
 - `tags` - tag reading/writing and undo snapshots
 - `playlist` - manual playlists, smart-playlist folders and nested folders
 - `m3u` - M3U parsing and export for manual and smart playlists
@@ -37,6 +38,7 @@ integration tests drive the real application.
 - `tray` - Linux StatusNotifierItem menu and transport commands
 - `theme` - palettes, JSON skins, live colour editor, surface/typography tokens, glass backdrop,
   accessibility scaling
+- `visualizer` - lactea MilkDrop engine, wgpu offscreen texture, preset list and transitions
 - `i18n` - translation catalogues and language switching
 - `settings` - persisted settings, shortcuts, columns and layouts
 - `icons` - Inter and Phosphor font registration, labels and logos

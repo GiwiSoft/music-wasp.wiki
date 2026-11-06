@@ -6,6 +6,9 @@
 cargo build --workspace
 ```
 
+The GUI renders with `wgpu` (Vulkan on Linux, DX12 on Windows, OpenGL ES fallback). Linux needs a
+working Vulkan or GL driver; the CI job installs `mesa-vulkan-drivers`.
+
 Linux dependencies are listed in [Installation](Installation).
 
 ## Tests
@@ -67,6 +70,7 @@ MUSICWASP_SCREENSHOT=/tmp/mini.png MUSICWASP_MINI=1 MUSICWASP_AUTOPLAY=1 cargo r
 MUSICWASP_SCREENSHOT=/tmp/restore.png MUSICWASP_RESTORE_DIALOG=1 cargo run -p musicwasp-gui
 MUSICWASP_SCREENSHOT=/tmp/grid.png MUSICWASP_ALBUM_GRID=1 cargo run -p musicwasp-gui
 MUSICWASP_SCREENSHOT=/tmp/undo.png MUSICWASP_UNDO=1 cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/viz-full.png MUSICWASP_VIS_FULLSCREEN=1 cargo run -p musicwasp-gui
 ```
 
 Use a temporary data directory to avoid touching a real library:
@@ -74,6 +78,9 @@ Use a temporary data directory to avoid touching a real library:
 ```bash
 MUSICWASP_DATA_DIR=/tmp/musicwasp-test MUSICWASP_SCREENSHOT=/tmp/shot.png cargo run -p musicwasp-gui
 ```
+
+On Wayland, eframe 0.36 can stall when the window is fully occluded and no frame callback arrives.
+For unattended screenshot runs, force XWayland with `MUSICWASP_X11=1`.
 
 ## Temporary Wayland patches
 

@@ -24,6 +24,7 @@ A native music manager and player for **Linux and Windows**. One binary, no Elec
 - fifteen skins, custom JSON themes, background images, a live colour editor and high-contrast mode
 - compact always-on-top mini player and optional Linux tray controls
 - Linux MPRIS2 controls and native Wayland drag-and-drop
+- MilkDrop visualizer with bundled presets, shuffle, Now Playing background and fullscreen
 
 ## Documentation
 
