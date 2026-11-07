@@ -26,6 +26,8 @@ integration tests drive the real application.
 - `autotag` - MusicBrainz/Cover Art Archive workflow
 - `reconcile` - dry-run matching of vanished rows to renamed files
 - `organize` - tag-based file moves, collision checks and the undo journal
+- `podcast` - RSS/Atom parsing and podcast subscription/episode storage
+- `radio` - internet radio station storage
 - `scrobble` - ListenBrainz submissions
 
 ## GUI modules

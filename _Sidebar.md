@@ -8,6 +8,7 @@
 - [File Organizer](File-Organizer)
 - [Tagging and Auto-tag](Tagging-and-Autotag)
 - [Playback and Audio](Playback-and-Audio)
+- [Podcasts and Radio](Podcasts-and-Radio)
 - [Mini Player and Tray](Mini-Player-and-Tray)
 - [Appearance and Accessibility](Appearance-and-Accessibility)
 - [CLI](CLI)
