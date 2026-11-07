@@ -22,8 +22,8 @@ cargo build --release
 ```
 
 `.env` is ignored by git. CI reads the same value from the GitHub `production` environment secret
-`ACCOUSTID_APIKEY`. The build script reruns when `.env` or the environment variable changes; the key
-is never printed. Users can still override it in **Settings → General**.
+`ACCOUSTID_APIKEY` in the tag build job. The build script reruns when `.env` or the environment
+variable changes; the key is never printed. There is no runtime key setting: rebuild to change it.
 
 ## Tests
 
