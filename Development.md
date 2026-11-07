@@ -11,6 +11,20 @@ working Vulkan or GL driver; the CI job installs `mesa-vulkan-drivers`.
 
 Linux dependencies are listed in [Installation](Installation).
 
+### AcoustID build key
+
+AcoustID fingerprint identification embeds an optional application key at compile time:
+
+```bash
+cp .env.example .env
+# ACCOUSTID_APIKEY=...
+cargo build --release
+```
+
+`.env` is ignored by git. CI reads the same value from the GitHub `production` environment secret
+`ACCOUSTID_APIKEY`. The build script reruns when `.env` or the environment variable changes; the key
+is never printed. Users can still override it in **Settings → General**.
+
 ## Tests
 
 ```bash

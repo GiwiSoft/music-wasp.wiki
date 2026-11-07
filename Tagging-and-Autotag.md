@@ -68,6 +68,30 @@ embedded by default.
 MusicBrainz requests respect its one-request-per-second rule and retry/backoff behavior. Custom API
 bases can be supplied for testing with `MUSICWASP_MUSICBRAINZ_API` and `MUSICWASP_COVERART_API`.
 
+## AcoustID identification
+
+If the album's tags are missing or wrong, **Identify with AcoustID** fingerprints the longest
+selected track with Chromaprint and looks the release up by audio fingerprint:
+
+1. select the album's tracks and open **Auto-tag**
+2. press **Identify with AcoustID**
+3. pick a release from the results and apply
+
+Requirements:
+
+- `fpcalc` from Chromaprint: `apt install libchromaprint-tools`,
+  `dnf install chromaprint-tools`, `pacman -S chromaprint`, or the Windows build from
+  <https://acoustid.org/chromaprint>. Set a custom path in **Settings → General** if it is not on
+  `PATH`.
+- a free AcoustID application key from <https://acoustid.org/new-application>.
+
+Release builds receive the key from the GitHub `production` environment secret
+`ACCOUSTID_APIKEY`. Local builds read an uncommitted `.env` at the repository root; copy
+`.env.example` and fill in the value. The key field in Settings overrides the built-in key.
+
+Fingerprints are sent to AcoustID. The key is an application identifier, not a user credential, but
+the generated fingerprint still describes the audio, so identification is opt-in.
+
 ## Cover tools
 
 The album grid provides:
