@@ -2,7 +2,6 @@
 
 ## Planned
 
-- AcoustID fingerprinting for auto-tag (requires a key and `fpcalc`)
 - device sync (MTP / Android)
 - podcast and internet radio support
 - lyrics display and synchronized `.lrc`
@@ -23,6 +22,7 @@
 - FTS5 trigram search index
 - rename reconciliation with a dry-run preview
 - tag-based file organizer with preview, collision detection and undo
+- AcoustID fingerprint identification for auto-tag
 - always-on-top mini player and optional Linux tray controls
 - library database backup and restore
 - external JSON skins, including Liquid Glass and Winamp Classic
