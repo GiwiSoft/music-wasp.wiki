@@ -25,6 +25,7 @@ A native music manager and player for **Linux and Windows**. One binary, no Elec
 - compact always-on-top mini player and optional Linux tray controls
 - Linux MPRIS2 controls and native Wayland drag-and-drop
 - podcast subscriptions and internet radio streams
+- synchronized .lrc lyrics with auto-scroll and click-to-seek
 - MilkDrop visualizer with bundled presets, shuffle, Now Playing background and fullscreen
 
 ## Documentation
@@ -36,6 +37,7 @@ A native music manager and player for **Linux and Windows**. One binary, no Elec
 - [File Organizer](File-Organizer)
 - [Tagging and Auto-tag](Tagging-and-Autotag)
 - [Playback and Audio](Playback-and-Audio)
+- [Lyrics](Lyrics)
 - [Mini Player and Tray](Mini-Player-and-Tray)
 - [Appearance and Accessibility](Appearance-and-Accessibility)
 - [CLI](CLI)

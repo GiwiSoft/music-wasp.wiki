@@ -87,6 +87,7 @@ MUSICWASP_SCREENSHOT=/tmp/undo.png MUSICWASP_UNDO=1 cargo run -p musicwasp-gui
 MUSICWASP_SCREENSHOT=/tmp/viz-full.png MUSICWASP_VIS_FULLSCREEN=1 cargo run -p musicwasp-gui
 MUSICWASP_SCREENSHOT=/tmp/radio.png MUSICWASP_VIEW=radio MUSICWASP_PLAY_RADIO=1 cargo run -p musicwasp-gui
 MUSICWASP_SCREENSHOT=/tmp/podcasts.png MUSICWASP_VIEW=podcasts MUSICWASP_PODCAST_FIRST=1 cargo run -p musicwasp-gui
+MUSICWASP_SCREENSHOT=/tmp/lyrics.png MUSICWASP_AUTOPLAY=1 MUSICWASP_LYRICS=1 MUSICWASP_SEEK=31 cargo run -p musicwasp-gui
 ```
 
 Use a temporary data directory to avoid touching a real library:

@@ -19,6 +19,7 @@ integration tests drive the real application.
 - `dsp` - 10-band RBQ peaking EQ and preamp
 - `analysis` - lock-free post-EQ PCM tap for the visualizer
 - `tags` - tag reading/writing and undo snapshots
+- `lyrics` - .lrc parsing, sidecar lookup and embedded tag lyrics
 - `playlist` - manual playlists, smart-playlist folders and nested folders
 - `m3u` - M3U parsing and export for manual and smart playlists
 - `smart` - JSON rule definitions compiled to SQL
