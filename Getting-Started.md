@@ -33,6 +33,7 @@ menu (☰) → **Track columns** to reorder, hide or reset columns and choose a 
 - `Space` pauses and resumes.
 - `Ctrl+Left` / `Ctrl+Right` change tracks.
 - The **Up Next** panel shows and reorders the queue.
+- The **Lyrics** panel follows the current track; add a sidecar `.lrc` file for synchronized lines.
 - `Ctrl+Up` / `Ctrl+Down` change volume.
 
 Playing a track updates its play count and last-played time. Manually changing track increments the
@@ -46,7 +47,7 @@ Advanced field filters are described in [Library and Search](Library-and-Search)
 ## Main menu
 
 The ☰ menu contains Settings, Library hygiene, Organize files from tags, Undo last tag write,
-Undo file moves, plain now-playing view, play queue visibility, track columns, album grid,
+Undo file moves, plain now-playing view, play queue and lyrics visibility, track columns, album grid,
 equalizer, sorting and listening-history filters.
 
 ## Settings

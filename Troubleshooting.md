@@ -77,6 +77,18 @@ pattern or rename the conflicting file; the organizer never overwrites.
 If undo reports an occupied original path, move the file that took it and run undo again. Failed
 moves stay in `moves-undo.json`. Empty source folders are left behind by design.
 
+## Lyrics do not appear
+
+- The panel must be open: use the quotes button in the transport bar, the main menu or Now Playing.
+- The `.lrc` file must sit beside the audio file and share its base name; `.LRC` also works.
+- Check that the timestamps are valid (`[mm:ss.xx]`, `[mm:ss.xxx]` or `[mm:ss:xx]`). A file with
+  invalid timestamps still loads as plain text, without highlighting.
+- Embedded tag lyrics are only used when no sidecar exists.
+- Radio and podcast streams do not have local lyrics; the panel shows a placeholder.
+- Use the reload button in the panel header after editing a sidecar file.
+
+See [Lyrics](Lyrics).
+
 ## Mini player
 
 The mini player is a separate always-on-top window. Close it with its X button or toggle **Mini

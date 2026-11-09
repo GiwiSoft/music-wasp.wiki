@@ -25,6 +25,13 @@ The right-hand **Up Next** panel shows the current track and upcoming queue. You
 
 Track context menu also offers **Play next** and **Add to queue**.
 
+## Lyrics
+
+The right-hand **Lyrics** panel follows the current local track. Synchronized `.lrc` files highlight
+the active line, auto-scroll and support click-to-seek; embedded tag lyrics and plain text are also
+shown. Toggle it from the transport bar, the main menu or the Now Playing screen. See
+[Lyrics](Lyrics).
+
 ## Output devices
 
 Settings → Track options lists available output devices. Switching devices keeps the current track and

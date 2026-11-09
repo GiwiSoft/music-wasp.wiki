@@ -32,6 +32,11 @@ Episodes stream from their enclosure URL. The library database stores:
 HTTP streams cannot seek reliably, so replaying an episode starts from the beginning. Progress is
 still useful for marking episodes as listened. Downloads and offline caching are not implemented.
 
+## Lyrics
+
+The [Lyrics](Lyrics) panel only reads local audio files and sidecar `.lrc` files. Radio and podcast
+streams show a placeholder because a stream URL does not identify an album track.
+
 ## Storage
 
 Radio station rows and podcast subscriptions live in the same SQLite database as the music

@@ -44,7 +44,7 @@ Stored values include:
 - skin and language
 - folded browser sections
 - track column order, visibility, widths and layout
-- queue panel visibility
+- queue panel and lyrics panel visibility
 - mini-player and tray visibility
 - folder watching and watched paths
 - ReplayGain and output device
@@ -70,6 +70,15 @@ The GUI reads embedded catalogues from `assets/i18n/`:
 - `es.json`
 
 English is the complete fallback catalogue. Keys are stable; missing keys fall back to English.
+
+## Lyrics files
+
+Lyrics are not stored in the data directory. MusicWasp looks for a sidecar file beside each audio
+file, with the same base name and an `.lrc` extension (`Song.flac` -> `Song.lrc`). Uppercase `.LRC`
+is also accepted. If no sidecar exists, lyrics embedded in the file tag are used.
+
+The lyrics panel visibility is saved as `lyrics_open` in `settings.json`. See
+[Lyrics](Lyrics) for timestamp formats and panel controls.
 
 ## Database schema
 

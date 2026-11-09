@@ -3,8 +3,6 @@
 ## Planned
 
 - device sync (MTP / Android)
-- podcast and internet radio support
-- lyrics display and synchronized `.lrc`
 - richer duplicate detection and optional automatic reconciliation
 
 ## Possible follow-ups
@@ -23,6 +21,8 @@
 - rename reconciliation with a dry-run preview
 - tag-based file organizer with preview, collision detection and undo
 - AcoustID fingerprint identification for auto-tag
+- podcast and internet radio support
+- lyrics display and synchronized `.lrc`
 - always-on-top mini player and optional Linux tray controls
 - library database backup and restore
 - external JSON skins, including Liquid Glass and Winamp Classic
