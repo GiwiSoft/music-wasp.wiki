@@ -50,6 +50,7 @@ Stored values include:
 - ReplayGain and output device
 - crossfade length
 - ListenBrainz toggle (the token is stored separately, see below)
+- local-network podcast setting (`allow_local_feeds`, off by default)
 - organizer pattern and music folder
 - session state: view, search, selection, volume, queue, window geometry
 

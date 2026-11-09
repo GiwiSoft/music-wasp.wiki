@@ -39,8 +39,13 @@ streams show a placeholder because a stream URL does not identify an album track
 
 ## Network access
 
-Feeds and episodes are fetched from whatever host they name, including addresses on your local
-network. Only subscribe to feeds you trust. See the accepted risk R1 in [Threat Model](Threat-Model).
+Podcast feeds and episodes may only use public internet addresses. A feed cannot point MusicWasp at
+`localhost`, your router or other devices on your network. To use a podcast server on your own
+network, turn on **Allow podcasts from local network addresses** in Settings → Track options.
+Radio streams are not affected: a station URL you type works on your LAN without the setting.
+
+Only subscribe to feeds you trust. See R1 in [Threat Model](Threat-Model) for the details and what
+remains.
 
 ## Storage
 

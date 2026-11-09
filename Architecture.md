@@ -20,6 +20,7 @@ integration tests drive the real application.
 - `analysis` - lock-free post-EQ PCM tap for the visualizer
 - `tags` - tag reading/writing and undo snapshots
 - `bounded` - size-capped reads for feeds, sidecars and downloaded covers
+- `netguard` - address policy for podcast feeds, enclosures and redirects (public addresses by default)
 - `dev` - endpoint overrides for tests, honoured only in debug builds
 - `lyrics` - .lrc parsing, sidecar lookup and embedded tag lyrics
 - `playlist` - manual playlists, smart-playlist folders and nested folders
