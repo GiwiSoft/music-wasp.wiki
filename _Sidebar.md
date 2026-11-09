@@ -15,6 +15,7 @@
 - [CLI](CLI)
 - [Configuration](Configuration)
 - [Architecture](Architecture)
+- [Threat Model](Threat-Model)
 - [Development](Development)
 - [Troubleshooting](Troubleshooting)
 - [Roadmap](Roadmap)

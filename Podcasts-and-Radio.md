@@ -37,6 +37,11 @@ still useful for marking episodes as listened. Downloads and offline caching are
 The [Lyrics](Lyrics) panel only reads local audio files and sidecar `.lrc` files. Radio and podcast
 streams show a placeholder because a stream URL does not identify an album track.
 
+## Network access
+
+Feeds and episodes are fetched from whatever host they name, including addresses on your local
+network. Only subscribe to feeds you trust. See the accepted risk R1 in [Threat Model](Threat-Model).
+
 ## Storage
 
 Radio station rows and podcast subscriptions live in the same SQLite database as the music
