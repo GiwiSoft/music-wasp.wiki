@@ -67,6 +67,8 @@ embedded by default.
 
 MusicBrainz requests respect its one-request-per-second rule and retry/backoff behavior. Custom API
 bases can be supplied for testing with `MUSICWASP_MUSICBRAINZ_API` and `MUSICWASP_COVERART_API`.
+Release builds ignore these variables, so a stray environment value cannot redirect requests or send
+the AcoustID key elsewhere. Debug builds (`cargo run`, `cargo test`) honour them.
 
 ## AcoustID identification
 

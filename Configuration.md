@@ -49,11 +49,27 @@ Stored values include:
 - folder watching and watched paths
 - ReplayGain and output device
 - crossfade length
-- ListenBrainz token and toggle
+- ListenBrainz toggle (the token is stored separately, see below)
 - organizer pattern and music folder
 - session state: view, search, selection, volume, queue, window geometry
 
 Settings are saved atomically on change.
+
+## ListenBrainz token
+
+The token is not written to `settings.json`. It goes to the operating system's credential store:
+
+- Linux: Secret Service (GNOME Keyring, KWallet, or any provider on `org.freedesktop.secrets`)
+- macOS: Keychain
+- Windows: Credential Manager
+
+Clearing the token field in Settings removes it from the store. A `settings.json` written by an
+older version is migrated automatically the next time MusicWasp starts.
+
+If no credential store is running (for example a bare Linux session without a Secret Service), the
+token is kept in `settings.json` instead. That file is written with owner-only permissions (0600 on
+Unix), and MusicWasp prints a notice on the terminal. Start a keyring provider to move the token out
+of the file.
 
 ## skins.json
 

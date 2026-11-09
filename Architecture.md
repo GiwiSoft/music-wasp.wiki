@@ -19,6 +19,8 @@ integration tests drive the real application.
 - `dsp` - 10-band RBQ peaking EQ and preamp
 - `analysis` - lock-free post-EQ PCM tap for the visualizer
 - `tags` - tag reading/writing and undo snapshots
+- `bounded` - size-capped reads for feeds, sidecars and downloaded covers
+- `dev` - endpoint overrides for tests, honoured only in debug builds
 - `lyrics` - .lrc parsing, sidecar lookup and embedded tag lyrics
 - `playlist` - manual playlists, smart-playlist folders and nested folders
 - `m3u` - M3U parsing and export for manual and smart playlists
@@ -38,6 +40,7 @@ integration tests drive the real application.
 - `hygiene` - missing files, duplicates and the rename preview window
 - `organize` - file organizer preview table and apply/undo window
 - `mini_player` - compact viewport and its command bridge
+- `debug_hooks` - `MUSICWASP_*` developer hooks, active only with `MUSICWASP_DEBUG=1`
 - `tray` - Linux StatusNotifierItem menu and transport commands
 - `theme` - palettes, JSON skins, live colour editor, surface/typography tokens, glass backdrop,
   accessibility scaling
@@ -45,6 +48,7 @@ integration tests drive the real application.
 - `i18n` - translation catalogues and language switching
 - `settings` - persisted settings, shortcuts, columns and layouts
 - `icons` - Inter and Phosphor font registration, labels and logos
+- `images` - bounded image decoding (dimension and allocation limits) for skins and cover art
 - `mpris` - Linux desktop integration
 
 ## Background work

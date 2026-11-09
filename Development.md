@@ -65,35 +65,40 @@ WATCH_MODE=test scripts/dev-watch.sh   # full tests
 
 ## Screenshot hooks
 
-Development builds support environment hooks that render screenshots and exit:
+Developer hooks are `MUSICWASP_*` environment variables that open dialogs, seed state or render a
+screenshot and exit. They are inert unless `MUSICWASP_DEBUG=1` is also set, in any build, so a normal
+launch never reads them. Some hooks are destructive: `MUSICWASP_UNDO` restores the last tag snapshot,
+`MUSICWASP_AUTOTAG_APPLY` writes tags, `MUSICWASP_SCAN` indexes a folder and `MUSICWASP_RESTORE_DIALOG`
+writes a backup file. Use a temporary data directory when you run them.
 
 ```bash
-MUSICWASP_SCREENSHOT=/tmp/shot.png MUSICWASP_AUTOPLAY=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/plain.png MUSICWASP_AUTOPLAY=1 MUSICWASP_PLAIN=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/tags.png MUSICWASP_EDITOR=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/rename.png MUSICWASP_RENAME=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/eq.png MUSICWASP_EQ=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/columns.png MUSICWASP_COLUMNS=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/scan.png MUSICWASP_SCAN=/path/to/music cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/settings.png MUSICWASP_SETTINGS=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/hygiene.png MUSICWASP_HYGIENE=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/renames.png MUSICWASP_RECONCILE=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/organize.png MUSICWASP_ORGANIZE=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/skin-editor.png MUSICWASP_SKIN_EDITOR=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/mini.png MUSICWASP_MINI=1 MUSICWASP_AUTOPLAY=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/restore.png MUSICWASP_RESTORE_DIALOG=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/grid.png MUSICWASP_ALBUM_GRID=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/undo.png MUSICWASP_UNDO=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/viz-full.png MUSICWASP_VIS_FULLSCREEN=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/radio.png MUSICWASP_VIEW=radio MUSICWASP_PLAY_RADIO=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/podcasts.png MUSICWASP_VIEW=podcasts MUSICWASP_PODCAST_FIRST=1 cargo run -p musicwasp-gui
-MUSICWASP_SCREENSHOT=/tmp/lyrics.png MUSICWASP_AUTOPLAY=1 MUSICWASP_LYRICS=1 MUSICWASP_SEEK=31 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/shot.png MUSICWASP_AUTOPLAY=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/plain.png MUSICWASP_AUTOPLAY=1 MUSICWASP_PLAIN=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/tags.png MUSICWASP_EDITOR=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/rename.png MUSICWASP_RENAME=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/eq.png MUSICWASP_EQ=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/columns.png MUSICWASP_COLUMNS=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/scan.png MUSICWASP_SCAN=/path/to/music cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/settings.png MUSICWASP_SETTINGS=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/hygiene.png MUSICWASP_HYGIENE=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/renames.png MUSICWASP_RECONCILE=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/organize.png MUSICWASP_ORGANIZE=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/skin-editor.png MUSICWASP_SKIN_EDITOR=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/mini.png MUSICWASP_MINI=1 MUSICWASP_AUTOPLAY=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/restore.png MUSICWASP_RESTORE_DIALOG=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/grid.png MUSICWASP_ALBUM_GRID=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/undo.png MUSICWASP_UNDO=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/viz-full.png MUSICWASP_VIS_FULLSCREEN=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/radio.png MUSICWASP_VIEW=radio MUSICWASP_PLAY_RADIO=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/podcasts.png MUSICWASP_VIEW=podcasts MUSICWASP_PODCAST_FIRST=1 cargo run -p musicwasp-gui
+MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/lyrics.png MUSICWASP_AUTOPLAY=1 MUSICWASP_LYRICS=1 MUSICWASP_SEEK=31 cargo run -p musicwasp-gui
 ```
 
-Use a temporary data directory to avoid touching a real library:
+Use a temporary data directory to avoid touching a real library. Add `MUSICWASP_DEBUG=1` to any
+hook command, as above:
 
 ```bash
-MUSICWASP_DATA_DIR=/tmp/musicwasp-test MUSICWASP_SCREENSHOT=/tmp/shot.png cargo run -p musicwasp-gui
+MUSICWASP_DATA_DIR=/tmp/musicwasp-test MUSICWASP_DEBUG=1 MUSICWASP_SCREENSHOT=/tmp/shot.png cargo run -p musicwasp-gui
 ```
 
 On Wayland, eframe 0.36 can stall when the window is fully occluded and no frame callback arrives.

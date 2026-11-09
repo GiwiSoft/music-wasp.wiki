@@ -61,7 +61,8 @@ Ratings and history can be used in sorting, filters and smart playlists.
 
 ## ListenBrainz
 
-Enable scrobbling in Settings → Track options and paste a user token. MusicWasp submits:
+Enable scrobbling in Settings → Track options and paste a user token. The token is stored in the OS
+credential store (see [Configuration](Configuration)). MusicWasp submits:
 
 - playing now when a track starts
 - a single listen after 50% or four minutes
