@@ -1,5 +1,9 @@
 # Podcasts and Radio
 
+![Podcast subscriptions](https://raw.githubusercontent.com/GiwiSoft/music-wasp/main/docs/podcasts.png)
+
+![Internet radio stations](https://raw.githubusercontent.com/GiwiSoft/music-wasp/main/docs/radio.png)
+
 ## Internet radio
 
 Open **Radio** from the left sidebar or the main menu.

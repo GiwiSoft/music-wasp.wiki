@@ -1,5 +1,7 @@
 # Playback and Audio
 
+![MilkDrop visualizer](https://raw.githubusercontent.com/GiwiSoft/music-wasp/main/docs/visualizer.png)
+
 ## Transport
 
 - play / pause / stop

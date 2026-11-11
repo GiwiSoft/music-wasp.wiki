@@ -1,5 +1,9 @@
 # Tagging and Auto-tag
 
+![Tag editor](https://raw.githubusercontent.com/GiwiSoft/music-wasp/main/docs/tag-editor.png)
+
+![Auto-tag by album](https://raw.githubusercontent.com/GiwiSoft/music-wasp/main/docs/autotag.png)
+
 ## Properties editor
 
 Select one track and press **Edit properties** (`Ctrl+F2`). Editable fields:

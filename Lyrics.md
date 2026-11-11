@@ -1,5 +1,7 @@
 # Lyrics
 
+![Synchronized lyrics panel](https://raw.githubusercontent.com/GiwiSoft/music-wasp/main/docs/lyrics.png)
+
 MusicWasp shows lyrics for local tracks in a dockable panel on the right. The active line follows
 playback when the file has timestamps.
 

@@ -1,5 +1,7 @@
 # Playlists
 
+![Playlist view with folders](https://raw.githubusercontent.com/GiwiSoft/music-wasp/main/docs/playlist-view.png)
+
 ## Manual playlists
 
 The plus menu beside **PLAYLISTS**:

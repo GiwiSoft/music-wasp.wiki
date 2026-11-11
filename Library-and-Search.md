@@ -1,5 +1,7 @@
 # Library and Search
 
+![Album grid](https://raw.githubusercontent.com/GiwiSoft/music-wasp/main/docs/album-grid.png)
+
 ## Library scanning
 
 MusicWasp indexes audio metadata into SQLite with `lofty`. Supported formats include MP3, FLAC, OGG,

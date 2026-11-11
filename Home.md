@@ -1,6 +1,6 @@
 # MusicWasp
 
-A native music manager and player for **Linux and Windows**. One binary, no Electron, no web view.
+A native music manager and player for **Linux, Windows and macOS**. One binary, no Electron, no web view.
 
 - Website: <https://giwisoft.github.io/music-wasp/>
 - Source: <https://github.com/GiwiSoft/music-wasp>
@@ -49,5 +49,5 @@ A native music manager and player for **Linux and Windows**. One binary, no Elec
 
 ## Requirements
 
-Linux needs Rust, ALSA headers and pkg-config. Windows needs the MSVC Rust toolchain. SQLite is
-bundled. See [Installation](Installation).
+Linux needs Rust, ALSA headers and pkg-config. Windows needs the MSVC Rust toolchain. macOS needs
+the Xcode command line tools. SQLite is bundled. See [Installation](Installation).

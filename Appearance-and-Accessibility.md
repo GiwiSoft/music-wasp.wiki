@@ -1,5 +1,7 @@
 # Appearance and Accessibility
 
+![Settings and appearance](https://raw.githubusercontent.com/GiwiSoft/music-wasp/main/docs/settings.png)
+
 ## Languages
 
 Bundled UI languages:

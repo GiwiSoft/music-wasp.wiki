@@ -1,5 +1,7 @@
 # Getting Started
 
+![MusicWasp library view](https://raw.githubusercontent.com/GiwiSoft/music-wasp/main/docs/screenshot.png)
+
 ## First scan
 
 1. Start the GUI.
