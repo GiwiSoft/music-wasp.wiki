@@ -135,5 +135,9 @@ UPDATE_SNAPSHOTS=force cargo test -p musicwasp-gui --test snapshots
 
 ## Release
 
-Tagged releases are built by GitHub Actions for Linux and Windows. Linux archives include binaries,
-desktop entry, icons, sample `skins.json` and translation files.
+Tagged releases are built by GitHub Actions for Linux, Windows, macOS arm64 and macOS x86_64. Linux
+archives include binaries, desktop entry, icons, sample `skins.json` and translation files.
+
+The `sbom` CI job generates a CycloneDX 1.6 SBOM from `Cargo.lock` with `cargo-sbom`, validates it
+against the package version, and uploads it as the `sbom` artifact. The release job verifies the
+SBOM and attaches it to the release as `musicwasp-<tag>-sbom.cdx.json`.

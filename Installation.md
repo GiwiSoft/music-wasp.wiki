@@ -65,8 +65,12 @@ cargo build --release
 Download a prebuilt archive from the
 [releases page](https://github.com/GiwiSoft/music-wasp/releases/latest).
 
-Linux archives include the desktop entry, icons, sample skins, translation catalogues and install
-script. Windows archives include the GUI and CLI binaries.
+Archives are published for Linux, Windows, macOS arm64 and macOS x86_64. Linux archives include the
+desktop entry, icons, sample skins, translation catalogues and install script. Windows and macOS
+archives include the GUI and CLI binaries.
+
+Each tagged release also publishes `musicwasp-<tag>-sbom.cdx.json`, a CycloneDX 1.6 SBOM of the
+workspace and its Cargo dependency graph.
 
 ## Linux desktop launcher
 
